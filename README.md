@@ -1,2 +1,2 @@
-# Web-App-Development-Practicals-
+# Web-App-Development-Practicals
 My Web App Development Repository!
